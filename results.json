@@ -1,0 +1,50 @@
+{
+ "autoscene": {
+  "flips": 0,
+  "jump cuts": 0,
+  "turned away": 0,
+  "into the lens": 1,
+  "blocked": 0,
+  "short shots": 870,
+  "cuts": 15239,
+  "starts wide": 858,
+  "cuts per minute": 13.0,
+  "ms per scene": 7.74
+ },
+ "one line at a time": {
+  "flips": 0,
+  "jump cuts": 0,
+  "turned away": 0,
+  "into the lens": 7,
+  "blocked": 0,
+  "short shots": 1705,
+  "cuts": 16866,
+  "starts wide": 900,
+  "cuts per minute": 14.4,
+  "ms per scene": 1.0
+ },
+ "a random good shot": {
+  "flips": 6563,
+  "jump cuts": 1388,
+  "turned away": 0,
+  "into the lens": 1646,
+  "blocked": 1440,
+  "short shots": 1822,
+  "cuts": 16889,
+  "starts wide": 158,
+  "cuts per minute": 14.4,
+  "ms per scene": 0.12
+ },
+ "in front of the speaker": {
+  "flips": 1643,
+  "jump cuts": 0,
+  "turned away": 0,
+  "into the lens": 18000,
+  "blocked": 17603,
+  "short shots": 1855,
+  "cuts": 17100,
+  "starts wide": 0,
+  "cuts per minute": 14.6,
+  "ms per scene": 0.01
+ }
+}
