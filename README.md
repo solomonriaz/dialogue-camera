@@ -1,6 +1,6 @@
-# autoscene
+# dialogue-camera
 
-[![tests](https://github.com/solomonriaz/autoscene/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/autoscene/actions/workflows/tests.yml)
+[![tests](https://github.com/solomonriaz/dialogue-camera/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/dialogue-camera/actions/workflows/tests.yml)
 
 Places the cameras and cuts of a dialogue scene by the rules of film, from the lines and where people stand. In 900 made-up conversations, no cut swaps the sides of the people who talk, no cut jumps, and no face is hidden behind someone. A camera that simply stands in front of the speaker looks at a face blocked by the listener in 17,603 of 18,000 shots. Random good shots, one per line, swap people's sides at 6,563 cuts.
 
@@ -70,8 +70,8 @@ Flips and jump cuts count cuts. Faces blocked and into the lens count shots. No 
 ## Run it
 
 ```
-git clone https://github.com/solomonriaz/autoscene
-cd autoscene
+git clone https://github.com/solomonriaz/dialogue-camera
+cd dialogue-camera
 pip install -e ".[dev]"
 pytest
 python benchmark.py
